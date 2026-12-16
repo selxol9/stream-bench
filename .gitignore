@@ -1,0 +1,7 @@
+# selxol9/stream-bench
+coverage/
+*.bak
+.vscode/
+.cache/
+lazy-lock.json
+.DS_Store
